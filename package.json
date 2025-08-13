@@ -1,0 +1,46 @@
+{
+  "name": "futbol-manager",
+  "version": "1.0.0",
+  "description": "Aplicación web moderna para la gestión de partidos de fútbol, equipos y jugadores",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx live-server --port=8000 --open=/",
+    "serve": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static files'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "futbol",
+    "soccer",
+    "management",
+    "web-app",
+    "responsive",
+    "javascript",
+    "html5",
+    "css3"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/futbol-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/futbol-manager/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/futbol-manager#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
